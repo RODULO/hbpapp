@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "913433845371",
+    "project_id": "protectog12",
+    "storage_bucket": "protectog12.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:913433845371:android:2e0d7c7fb9a44dc6458cde",
+        "android_client_info": {
+          "package_name": "com.con2firebaseg12.con2g12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoG36Kd3AweoU6iB9bFRyPJ9ScITRo00s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:913433845371:android:1697dd3ba75cee10458cde",
+        "android_client_info": {
+          "package_name": "com.example.hbpapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoG36Kd3AweoU6iB9bFRyPJ9ScITRo00s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:913433845371:android:ba673573cef06a0f458cde",
+        "android_client_info": {
+          "package_name": "com.groupg12.conectionfirebase1g12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoG36Kd3AweoU6iB9bFRyPJ9ScITRo00s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
