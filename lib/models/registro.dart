@@ -1,3 +1,5 @@
+import 'package:cloud_firestore/cloud_firestore.dart';
+
 class Registro {
   final String nombre;
   final String guardia;
@@ -20,6 +22,7 @@ class Registro {
       'fecha': fecha,
       'area': area,
       'imagenes': imagenes,
+      'timestamp': FieldValue.serverTimestamp(),
     };
   }
 
